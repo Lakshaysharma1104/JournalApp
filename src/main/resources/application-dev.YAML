@@ -1,0 +1,16 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://sharmalakshay9000:kmhH1Ikx1TQoCIez@cluster0.fyab3vw.mongodb.net/journaldb?retryWrites=true&w=majority&appName=Cluster0
+      database: journaldb
+      auto-index-creation: true
+  application:
+    name: myFirstProject
+server:
+  port: 8081
+
+#logging:
+#  level:
+#    com:
+#      example:
+#        myFirstProject: DEBUG
